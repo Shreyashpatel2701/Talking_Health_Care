@@ -1,0 +1,139 @@
+{
+  "intents": [
+    {
+      "tag": "Common Cold",
+      "patterns": [
+        "sneezing, runny nose, sore throat, cough",
+        "stuffy nose, watery eyes, coughing",
+        "mild fever, sneezing, nasal congestion",
+        "congestion, post nasal drip, tiredness"
+      ],
+      "responses": [
+        "It seems like you may have the common cold. Rest and stay hydrated. If it persists, consider consulting a doctor."
+      ]
+    },
+    {
+      "tag": "Flu",
+      "patterns": [
+        "high fever, body aches, dry cough, chills",
+        "sore throat, headache, fatigue, muscle pain",
+        "chills, fever, dry cough, tiredness",
+        "high temperature, severe cough, weakness"
+      ],
+      "responses": [
+        "It looks like you might have the flu. Rest, drink fluids, and see a healthcare provider if symptoms worsen."
+      ]
+    },
+    {
+      "tag": "COVID-19",
+      "patterns": [
+        "fever, dry cough, difficulty breathing, loss of taste",
+        "shortness of breath, fatigue, dry cough, sore throat",
+        "cough, fever, tiredness, no sense of smell",
+        "loss of smell, breathing problems, dry cough"
+      ],
+      "responses": [
+        "These symptoms may indicate COVID-19. Please isolate and get tested. Contact a healthcare professional immediately."
+      ]
+    },
+    {
+      "tag": "Migraine",
+      "patterns": [
+        "headache, nausea, sensitivity to light",
+        "pulsating pain in head, vomiting, light sensitivity",
+        "blurred vision, headache, sound sensitivity",
+        "throbbing headache, dizziness, nausea"
+      ],
+      "responses": [
+        "This sounds like a migraine. Try to rest in a dark, quiet room. Consult a doctor if the headaches persist."
+      ]
+    },
+    {
+      "tag": "Diabetes",
+      "patterns": [
+        "frequent urination, increased thirst, weight loss",
+        "blurred vision, fatigue, hunger, slow healing wounds",
+        "excessive thirst, frequent urination, tiredness",
+        "fatigue, weight loss, blurred vision"
+      ],
+      "responses": [
+        "These symptoms could indicate diabetes. Please get a blood sugar test and consult your physician."
+      ]
+    },
+    {
+      "tag": "Hypertension",
+      "patterns": [
+        "high blood pressure, headache, chest pain",
+        "dizziness, shortness of breath, blurred vision",
+        "irregular heartbeat, nosebleeds, fatigue",
+        "persistent high blood pressure readings"
+      ],
+      "responses": [
+        "You might be experiencing hypertension. Consider monitoring your blood pressure and seeing a doctor for further evaluation."
+      ]
+    },
+    {
+      "tag": "Asthma",
+      "patterns": [
+        "shortness of breath, chest tightness, wheezing",
+        "coughing at night, difficulty breathing, wheezing",
+        "breathlessness, tight chest, coughing",
+        "wheezing, coughing, chest pain"
+      ],
+      "responses": [
+        "You could have asthma. It's advisable to use a prescribed inhaler and speak with your healthcare provider."
+      ]
+    },
+    {
+      "tag": "Allergy",
+      "patterns": [
+        "sneezing, itchy eyes, runny nose",
+        "rash, itchy skin, watery eyes",
+        "sneezing, hives, nasal congestion",
+        "itching, swelling, skin redness"
+      ],
+      "responses": [
+        "These symptoms are common with allergies. Avoid allergens and consider antihistamines if necessary. Consult a doctor for severe reactions."
+      ]
+    },
+    {
+      "tag": "Depression",
+      "patterns": [
+        "feeling sad, loss of interest, fatigue",
+        "sleep problems, loss of appetite, feeling hopeless",
+        "persistent sadness, lack of motivation, tiredness",
+        "trouble concentrating, low energy, feeling empty"
+      ],
+      "responses": [
+        "You might be experiencing symptoms of depression. Please reach out to a mental health professional for support and care."
+      ]
+    },
+    {
+      "tag": "Stomach Infection",
+      "patterns": [
+        "nausea, vomiting, diarrhea, abdominal pain",
+        "stomach cramps, fever, loose motion",
+        "vomiting, stomach pain, watery stool",
+        "abdominal discomfort, diarrhea, fatigue"
+      ],
+      "responses": [
+        "These symptoms suggest a stomach infection. Stay hydrated and consult a doctor if symptoms persist."
+      ]
+    },
+    {
+      "tag": "exit",
+      "patterns": [
+        "bye",
+        "exit",
+        "quit",
+        "goodbye",
+        "see you later"
+      ],
+      "responses": [
+        "Take care! Feel free to chat with me again if you feel unwell.",
+        "Goodbye! Stay healthy!",
+        "See you later! Wishing you good health."
+      ]
+    }
+  ]
+}
